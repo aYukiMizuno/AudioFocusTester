@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">AudioFocusTester</string>
+    
+    <!-- Content Types for AudioFocus -->
+    <string-array name="content_types">
+        <item>MUSIC</item>
+        <item>SPEECH</item>
+    </string-array>
+    
+    <!-- Focus Gain Types for AudioFocus -->
+    <string-array name="focus_gains">
+        <item>AUDIOFOCUS_GAIN</item>
+        <item>AUDIOFOCUS_GAIN_TRANSIENT</item>
+        <item>AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK</item>
+        <item>AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE</item>
+    </string-array>
+</resources>
